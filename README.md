@@ -196,15 +196,3 @@ SMS-Spam-Detection/
 ├── spam.csv
 └── README.md
 ```
-
-## Notes and Limitations
-
-- The notebook expects the dataset columns `v1` and `v2`.
-- The Bigram sentence-probability calculation does not use smoothing, so unseen bigrams produce a zero sentence probability.
-- The Word2Vec message representation is a simple average of token embeddings.
-- The notebook evaluates models but does not include a saved-model export or a separate prediction/API application.
-- The notebook's feature matrices are converted to dense Pandas DataFrames; for a much larger dataset, sparse matrices may be more memory-efficient.
-
-## Author
-
-Add your name, course, institution, or project-team details here.
